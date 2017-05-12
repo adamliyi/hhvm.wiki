@@ -24,4 +24,6 @@
    * When install composer: `mv composer.phar /usr/local/bin/composer`
    * Port 80 is used by MySQL by default, use 8888 for nginx (/etc/nginx/sites-enabled/default)
    * `/etc/systemd/system/hhvm.service` and `/etc/init.d/hhvm` are duplicated. Just need `hhvm.service`
-   * Note to change hhvm binary path in `hhvm.service`
+   * Remember to change hhvm binary path in `hhvm.service`
+   * `/home/openpower/hhvm_adam/install/hhvm-next/bin/hhvm perf.php --<test_case> --hhvm=/home/openpower/hhvm_adam/install/hhvm-next/bin/hhvm`
+   * `/home/openpower/hhvm_adam/install/hhvm-next/bin/hhvm perf.php --<test_case> --php5=/usr/bin/php-cgi`
